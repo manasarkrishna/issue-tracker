@@ -1,0 +1,115 @@
+# Simplified Issue Tracker – Requirements Document
+
+1. Overview
+This document describes the functional and non-functional requirements of the
+Simplified Issue Tracker Web Application. The application allows users to create,
+view, update, and manage issue tickets through a simple web interface backed by
+a RESTful API.
+
+---
+
+2. Objectives
+- Build a minimal yet complete full-stack application
+- Demonstrate frontend and backend integration
+- Follow basic REST API and validation best practices
+- Provide a clean and user-friendly interface
+
+---
+
+3. Scope
+The system focuses on basic issue tracking functionality. It does not include
+user authentication, authorization, or role-based access. The application is
+intended for evaluation and learning purposes.
+
+---
+
+4. Functional Requirements
+
+4.1 Issue Creation
+- The system shall allow users to create a new issue.
+- Each issue must have a non-empty title.
+- The description field is optional.
+- The system shall store the issue with an initial status of `open`.
+
+---
+
+4.2 Issue Viewing
+- The system shall display a list of all issues.
+- Each issue shall display its title and current status.
+- The system shall allow users to view full details of a single issue.
+
+---
+
+4.3 Issue Update
+- The system shall allow users to update an issue’s title.
+- The system shall allow users to update the description.
+- The system shall allow users to update the issue status.
+- Only valid status values (`open`, `in_progress`, `closed`) shall be accepted.
+
+---
+
+4.4 Search and UI Behavior
+- The system shall provide a search bar to filter issues by title or description.
+- The system shall show a loading indicator while data is being fetched.
+- The system shall provide user feedback for successful and failed actions.
+
+---
+
+5. Validation Requirements
+- Title must not be empty during creation or update.
+- Status values must be restricted to predefined valid values.
+- Invalid requests shall return meaningful error messages.
+- Validation shall be handled on both frontend and backend.
+
+---
+
+6. API Requirements
+The backend shall expose RESTful APIs to support:
+- Creating an issue
+- Retrieving all issues
+- Retrieving a single issue by ID
+- Updating an issue
+
+All API responses shall use JSON and appropriate HTTP status codes.
+
+---
+
+7. Non-Functional Requirements
+
+7.1 Usability
+- The user interface shall be responsive and mobile-friendly.
+- Issue status shall be visually distinguishable using color-coded badges.
+
+7.2 Performance
+- The system shall provide quick response times for standard operations.
+- Client-side state management shall be used to reduce unnecessary API calls.
+
+7.3 Reliability
+- The system shall handle invalid inputs gracefully.
+- Backend failures shall not cause the frontend to crash.
+
+---
+
+8. Technology Stack
+- Frontend: HTML, CSS, Bootstrap, JavaScript
+- Backend: PHP (REST API)
+- Database: MySQL
+- Version Control: Git and GitHub
+
+---
+
+ 9. How to Run the Application (Local Setup)
+
+9.1 Prerequisites
+- XAMPP (Apache + MySQL)
+- Web browser
+- Git (optional, for version control)
+
+---
+9.2 Setup Steps
+1. Clone or download the project repository.
+2. Place the project folder inside:C:\xampp\htdocs\issue-tracker
+
+3. Start Apache and MySQL from XAMPP Control Panel.
+4. Open phpMyAdmin at:http://localhost/phpmyadmin
+
